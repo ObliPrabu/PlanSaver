@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-24",
+  "updated": "2026-11-30",
   "deals": [
     {
       "carrier": "T-Mobile",
@@ -110,6 +110,10 @@
         "international": {
           "text": "Travel and international roaming are a breeze with Minternational Pass from Mint Mobile . Offered in 1, 3, and 10-day passes to fit any travel plans or itinerary.",
           "updated": "2026-10-19"
+        },
+        "slowdown": {
+          "text": "Taxes and fees extra. Unlimited only customers who use over 50GB/mo. may notice reduced speeds for the rest of the monthly cycle \u2026",
+          "updated": "2026-11-30"
         }
       }
     },
