@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "note": "Names only. tools/refresh_catalog.py fills every number (with its source and date); nothing here is hand-researched.",
   "phones": [
     {
@@ -14,7 +14,7 @@
         "storage": "https://www.gsmarena.com/apple_iphone_17-14050.php"
       },
       "updated": "2026-11-01",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "display": 6.3,
       "batteryMah": 3692,
       "chip": "A19",
@@ -598,7 +598,7 @@
       "modelYear": 2026,
       "price": 32400.0,
       "updated": "2026-11-26",
-      "checked": "2026-12-03"
+      "checked": "2026-12-05"
     },
     {
       "id": "kia-sportage",
@@ -625,7 +625,7 @@
       "annualFuelCost": 1950,
       "modelYear": 2026,
       "updated": "2026-11-26",
-      "checked": "2026-12-03"
+      "checked": "2026-12-05"
     }
   ],
   "insurers": [
@@ -638,7 +638,7 @@
         "fullMonthly": "https://www.shopback.com/blog/finance/us-car-insurance-geico-vs-progressive-vs-state-farm-vs-allstate-2026"
       },
       "updated": "2026-10-23",
-      "checked": "2026-12-03"
+      "checked": "2026-12-05"
     },
     {
       "id": "geico",
@@ -651,7 +651,7 @@
       },
       "fullMonthly": 143.0,
       "updated": "2026-10-23",
-      "checked": "2026-12-03"
+      "checked": "2026-12-05"
     },
     {
       "id": "progressive",
@@ -662,7 +662,7 @@
         "fullMonthly": "https://www.shopback.com/blog/finance/us-car-insurance-geico-vs-progressive-vs-state-farm-vs-allstate-2026"
       },
       "updated": "2026-10-23",
-      "checked": "2026-12-03"
+      "checked": "2026-12-05"
     },
     {
       "id": "allstate",
@@ -673,42 +673,42 @@
         "fullMonthly": "https://www.shopback.com/blog/finance/us-car-insurance-geico-vs-progressive-vs-state-farm-vs-allstate-2026"
       },
       "updated": "2026-10-23",
-      "checked": "2026-12-03"
+      "checked": "2026-12-05"
     },
     {
       "id": "nationwide",
       "name": "Nationwide",
       "url": "https://www.nationwide.com/personal/insurance/auto/",
-      "checked": "2026-12-03"
+      "checked": "2026-12-05"
     },
     {
       "id": "farmers",
       "name": "Farmers",
       "url": "https://www.farmers.com/auto/",
-      "checked": "2026-12-03"
+      "checked": "2026-12-05"
     },
     {
       "id": "liberty-mutual",
       "name": "Liberty Mutual",
       "url": "https://www.libertymutual.com/auto-insurance",
-      "checked": "2026-12-03"
+      "checked": "2026-12-05"
     },
     {
       "id": "travelers",
       "name": "Travelers",
       "url": "https://www.travelers.com/car-insurance",
-      "fullMonthly": 132.0,
+      "fullMonthly": 138.0,
       "sources": {
         "fullMonthly": "https://www.nerdwallet.com/insurance/auto/cheapest-car-insurance"
       },
-      "updated": "2026-11-03",
-      "checked": "2026-12-03"
+      "updated": "2026-12-05",
+      "checked": "2026-12-05"
     },
     {
       "id": "american-family",
       "name": "American Family",
       "url": "https://www.amfam.com/insurance/car",
-      "checked": "2026-12-03"
+      "checked": "2026-12-05"
     }
   ],
   "insurancePages": [
