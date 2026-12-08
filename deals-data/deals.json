@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-08",
   "deals": [
     {
       "carrier": "T-Mobile",
@@ -135,12 +135,17 @@
         "slowdown": {
           "text": "After 2 GB/day of data, speeds reduced to 3G.",
           "updated": "2026-10-18"
+        },
+        "activation": {
+          "text": "Jun 24, 2024 \u00b7 According to the publication\u2019s review of Visible, \u201cThere are no contracts, no setup or activation fees, and no overage \u2026",
+          "updated": "2026-12-08"
         }
       },
       "plans": [
         "Visible+"
       ],
-      "ignoreFreePhone": true
+      "ignoreFreePhone": true,
+      "activationFee": 0.0
     },
     {
       "carrier": "Total Wireless",
