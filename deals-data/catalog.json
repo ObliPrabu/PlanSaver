@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "note": "Names only. tools/refresh_catalog.py fills every number (with its source and date); nothing here is hand-researched.",
   "phones": [
     {
@@ -14,7 +14,7 @@
         "storage": "https://www.gsmarena.com/apple_iphone_17-14050.php"
       },
       "updated": "2026-11-01",
-      "checked": "2026-12-08",
+      "checked": "2026-12-09",
       "display": 6.3,
       "batteryMah": 3692,
       "chip": "A19",
@@ -286,10 +286,10 @@
       "mpgUnit": "MPG",
       "fuelType": "Regular",
       "bodyType": "Small Sport Utility Vehicle 2WD",
-      "annualFuelCost": 1250,
+      "annualFuelCost": 1200,
       "modelYear": 2026,
-      "updated": "2026-11-24",
-      "checked": "2026-12-07"
+      "updated": "2026-12-09",
+      "checked": "2026-12-09"
     },
     {
       "id": "honda-civic",
@@ -313,10 +313,10 @@
       "mpgUnit": "MPG",
       "fuelType": "Regular",
       "bodyType": "Midsize Cars",
-      "annualFuelCost": 1600,
+      "annualFuelCost": 1550,
       "modelYear": 2026,
-      "updated": "2026-11-24",
-      "checked": "2026-12-07"
+      "updated": "2026-12-09",
+      "checked": "2026-12-09"
     },
     {
       "id": "honda-accord",
@@ -340,10 +340,10 @@
       "mpgUnit": "MPG",
       "fuelType": "Regular",
       "bodyType": "Large Cars",
-      "annualFuelCost": 1700,
+      "annualFuelCost": 1600,
       "modelYear": 2026,
-      "updated": "2026-11-24",
-      "checked": "2026-12-07"
+      "updated": "2026-12-09",
+      "checked": "2026-12-09"
     },
     {
       "id": "honda-crv",
@@ -367,10 +367,10 @@
       "mpgUnit": "MPG",
       "fuelType": "Regular",
       "bodyType": "Midsize Station Wagons",
-      "annualFuelCost": 1800,
+      "annualFuelCost": 1750,
       "modelYear": 2026,
-      "updated": "2026-11-24",
-      "checked": "2026-12-07"
+      "updated": "2026-12-09",
+      "checked": "2026-12-09"
     },
     {
       "id": "tesla-model-3",
@@ -399,7 +399,7 @@
       "rangeMiles": 321,
       "modelYear": 2026,
       "updated": "2026-10-23",
-      "checked": "2026-12-07"
+      "checked": "2026-12-09"
     },
     {
       "id": "tesla-model-y",
@@ -428,7 +428,7 @@
       "rangeMiles": 303,
       "modelYear": 2026,
       "updated": "2026-10-23",
-      "checked": "2026-12-07"
+      "checked": "2026-12-09"
     },
     {
       "id": "ford-f150",
@@ -452,10 +452,10 @@
       "mpgUnit": "MPG",
       "fuelType": "Regular",
       "bodyType": "Standard Pickup Trucks 2WD",
-      "annualFuelCost": 2600,
+      "annualFuelCost": 2450,
       "modelYear": 2026,
-      "updated": "2026-11-24",
-      "checked": "2026-12-07"
+      "updated": "2026-12-09",
+      "checked": "2026-12-09"
     },
     {
       "id": "ford-maverick",
@@ -480,10 +480,10 @@
       "mpgUnit": "MPG",
       "fuelType": "Regular",
       "bodyType": "Small Pickup Trucks 2WD",
-      "annualFuelCost": 2100,
+      "annualFuelCost": 2000,
       "modelYear": 2026,
-      "updated": "2026-11-24",
-      "checked": "2026-12-07",
+      "updated": "2026-12-09",
+      "checked": "2026-12-09",
       "price": 59190.0
     },
     {
@@ -508,10 +508,10 @@
       "mpgUnit": "MPG",
       "fuelType": "Regular",
       "bodyType": "Midsize Cars",
-      "annualFuelCost": 1750,
+      "annualFuelCost": 1650,
       "modelYear": 2026,
-      "updated": "2026-11-24",
-      "checked": "2026-12-07"
+      "updated": "2026-12-09",
+      "checked": "2026-12-09"
     },
     {
       "id": "hyundai-ioniq-5",
@@ -540,7 +540,7 @@
       "rangeMiles": 318,
       "modelYear": 2026,
       "updated": "2026-10-23",
-      "checked": "2026-12-07"
+      "checked": "2026-12-09"
     },
     {
       "id": "subaru-outback",
@@ -565,11 +565,11 @@
       "mpgUnit": "MPG",
       "fuelType": "Regular",
       "bodyType": "Small Sport Utility Vehicle 4WD",
-      "annualFuelCost": 2000,
+      "annualFuelCost": 1900,
       "modelYear": 2026,
       "price": 32995.0,
-      "updated": "2026-11-24",
-      "checked": "2026-12-07"
+      "updated": "2026-12-09",
+      "checked": "2026-12-09"
     },
     {
       "id": "chevrolet-equinox",
