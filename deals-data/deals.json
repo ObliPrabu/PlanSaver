@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-14",
   "deals": [
     {
       "carrier": "T-Mobile",
@@ -79,6 +79,10 @@
         "international": {
           "text": "For long stays Monthly international plan Get unlimited talk and text, plus 22GB of data in over 210 destinations for a flat $110/month fee.",
           "updated": "2026-10-19"
+        },
+        "perks": {
+          "text": "Learn how to get up to $1,200 off iPhone 18 Pro Max with iPhone trade-in. Any condition. Plus, get iPad for $3.99/mo. and Apple \u2026 Read more",
+          "updated": "2026-12-14"
         }
       },
       "ignore": [
